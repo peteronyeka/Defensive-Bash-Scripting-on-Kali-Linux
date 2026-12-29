@@ -240,7 +240,7 @@ The Lab 3 practice scripts (`f`, `g`, `m`, `edit1`, `code1` to `code6`) are in [
  
 ## Author
  
-**Peter Nnenyelike**: MSc Cybersecurity student at the University of Hertfordshire, with a background in IT support and SOC analysis.
+**Peter Nnenyelike**: MSc Cybersecurity (with Distinction), MSc Computer Science, BSc Computer Science, CompTIA S+, CompTIA N+, CompTIA CySA+
  
 - Portfolio: [peterstech.net](https://peterstech.net)
 - GitHub: [@PeterOnyeka](https://github.com/PeterOnyeka)
