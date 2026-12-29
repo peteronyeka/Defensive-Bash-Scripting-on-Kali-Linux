@@ -1,5 +1,7 @@
 # Defensive Bash Scripting on Kali Linux
- 
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Defensive_Security-blue?style=flat)
 **Peter Nnenyelike** · MSc Cybersecurity, University of Hertfordshire · Cyber Operations module (Labs 3 and 4)
  
 [peterstech.net](https://peterstech.net) · [github.com/PeterOnyeka](https://github.com/PeterOnyeka)
@@ -239,11 +241,19 @@ The Lab 3 practice scripts (`f`, `g`, `m`, `edit1`, `code1` to `code6`) are in [
 ```
  
 ## Author
- 
-**Peter Nnenyelike**: MSc Cybersecurity (with Distinction), MSc Computer Science, BSc Computer Science, CompTIA S+, CompTIA N+, CompTIA CySA+
- 
-- Portfolio: [peterstech.net](https://peterstech.net)
-- GitHub: [@PeterOnyeka](https://github.com/PeterOnyeka)
+
+**Peter Nnenyelike** · MSc Cybersecurity (in progress, on track for Distinction) · MSc Computer Science · BSc Computer Science
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-peterstech.net-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://peterstech.net)
+[![GitHub](https://img.shields.io/badge/GitHub-peteronyeka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peteronyeka)
+
+### Certifications
+
+[![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-A-PLUS-BADGE-ID)
+[![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-NETWORK-PLUS-BADGE-ID)
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-SECURITY-PLUS-BADGE-ID)
+[![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-CYSA-PLUS-BADGE-ID)
+[![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/YOUR-GOOGLE-BADGE-ID)
  
 ## Disclaimer
 All testing took place on isolated virtual machines that I control, for coursework. The attack simulations (failed SSH logins, file tampering) are for learning only. Don't run them against systems you don't own or have permission to test.
