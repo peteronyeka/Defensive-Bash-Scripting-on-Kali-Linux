@@ -246,6 +246,7 @@ The Lab 3 practice scripts (`f`, `g`, `m`, `edit1`, `code1` to `code6`) are in [
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-peterstech.net-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://peterstech.net)
 [![GitHub](https://img.shields.io/badge/GitHub-peteronyeka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peteronyeka)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Peter_Nnenyelike-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/peter-nnenyelike-4061361a8/)
 
 ### Certifications
 
