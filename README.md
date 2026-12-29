@@ -202,8 +202,8 @@ Tested on Kali Linux. The monitors need `inotify-tools`, and log analysis needs 
  
 ```bash
 sudo apt install inotify-tools rsyslog
-git clone https://github.com/PeterOnyeka/defensive-bash-scripting.git
-cd defensive-bash-scripting
+git clone https://github.com/peteronyeka/Defensive-Bash-Scripting-on-Kali-Linux.git
+cd Defensive-Bash-Scripting-on-Kali-Linux
 chmod +x scripts/*/*.sh
  
 sudo ./scripts/lab3-cyber/webmonitor2.sh     # in a second terminal: sudo touch /var/www/html/test.html
@@ -249,11 +249,29 @@ The Lab 3 practice scripts (`f`, `g`, `m`, `edit1`, `code1` to `code6`) are in [
 
 ### Certifications
 
-[![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-A-PLUS-BADGE-ID)
-[![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-NETWORK-PLUS-BADGE-ID)
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-SECURITY-PLUS-BADGE-ID)
-[![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/YOUR-CYSA-PLUS-BADGE-ID)
-[![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/YOUR-GOOGLE-BADGE-ID)
+**CompTIA**
+
+[![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/72b887a5-c982-4db0-a0ef-b8b1fc4d6b34)
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/6d7ed162-2771-4b3c-9045-5e52d06c084a)
+[![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/f4c164d8-d76d-4258-a602-8d4b49615e25)
+[![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/28e81fbd-8d5a-43a0-b270-9008906f215e)
+
+**CompTIA stackable certifications**
+
+[![CompTIA CSAP](https://img.shields.io/badge/CSAP-Security_Analytics_Professional-58595B?style=for-the-badge)](https://www.credly.com/badges/b7cec15b-e37f-4d3d-8a11-f171643cd1be)
+[![CompTIA CSIS](https://img.shields.io/badge/CSIS-Secure_Infrastructure_Specialist-58595B?style=for-the-badge)](https://www.credly.com/badges/19bfb906-5118-43f9-a079-0f573af7f70b)
+[![CompTIA CIOS](https://img.shields.io/badge/CIOS-IT_Operations_Specialist-58595B?style=for-the-badge)](https://www.credly.com/badges/f50c8f8a-e9f2-401a-807d-56f7c6ef1e92)
+
+**Google**
+
+[![Google Cybersecurity Professional Certificate](https://img.shields.io/badge/Google-Cybersecurity_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/631779fd-2787-42aa-a5d5-505cfe86977e)
+
+**Cisco Networking Academy**
+
+[![Cisco Introduction to Cybersecurity](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/f28d4b78-66fb-4dda-9051-8826fe94e48b)
+[![Cisco Networking Devices and Initial Configuration](https://img.shields.io/badge/Cisco-Networking_Devices_and_Initial_Configuration-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/4eb4ef3c-4a59-4d22-b002-597666e4ab68)
+
+*Click any badge to verify it on Credly.*
  
 ## Disclaimer
 All testing took place on isolated virtual machines that I control, for coursework. The attack simulations (failed SSH logins, file tampering) are for learning only. Don't run them against systems you don't own or have permission to test.
